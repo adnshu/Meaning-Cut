@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Meaning Cut 语义编辑，字幕识别最终版",
+  "description": "An intelligent video editor that allows you to edit video content by editing the transcribed text. Features Gemini-powered transcription, real-time preview of cuts, and SRT subtitle export.",
+  "requestFramePermissions": []
+}
